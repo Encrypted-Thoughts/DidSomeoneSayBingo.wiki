@@ -9,7 +9,7 @@ The mod was mostly made with server side play in mind but it is possible to play
 See the server side installation instructions at the [server installation instructions page](https://github.com/Encrypted-Thoughts/DidSomeoneSayBingo/wiki/Installation#server) or the single player installation instructions at the [single player installation instructions page](https://github.com/Encrypted-Thoughts/DidSomeoneSayBingo/wiki/Installation#single-player).
 
 ## Game Info
-Minecraft Bingo as this mod does it is a minigame where players team up in up to 8 teams to find items on a randomly generated 5x5 bingo card. The first team to get bingo or the team with the most items found at the end of the time limit wins the game.
+Minecraft Bingo, as this mod does it, is a minigame where players team up in up to 8 teams to find items on a randomly generated 5x5 bingo card. The first team to get bingo or the team with the most items found at the end of the time limit wins the game.
 
 ### Game Modes
 Currently there are three different game varieties supported.
