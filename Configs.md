@@ -1417,7 +1417,7 @@ Location: `config\bingo\presets\`
 {
   "Name": "Overworld - Easy",
   "Dimension": "minecraft:overworld",
-  "GameMode": "Bingo",
+  "GameMode": "bingo",
   "YSpawnOffset": 50,
   "MaxYLevel": 200,
   "PlayAreaRadius": 1000000,
@@ -1491,7 +1491,7 @@ Location: `config\bingo\presets\`
 {
   "Name": "Overworld - Normal",
   "Dimension": "minecraft:overworld",
-  "GameMode": "Bingo",
+  "GameMode": "bingo",
   "YSpawnOffset": 50,
   "MaxYLevel": 200,
   "PlayAreaRadius": 1000000,
@@ -1565,7 +1565,7 @@ Location: `config\bingo\presets\`
 {
   "Name": "Overworld - Hard",
   "Dimension": "minecraft:overworld",
-  "GameMode": "Bingo",
+  "GameMode": "bingo",
   "YSpawnOffset": 50,
   "MaxYLevel": 200,
   "PlayAreaRadius": 1000000,
@@ -1639,7 +1639,7 @@ Location: `config\bingo\presets\`
 {
   "Name": "Overworld - Super",
   "Dimension": "minecraft:overworld",
-  "GameMode": "Blackout",
+  "GameMode": "blackout",
   "YSpawnOffset": 50,
   "MaxYLevel": 200,
   "PlayAreaRadius": 1000000,
@@ -1800,7 +1800,7 @@ Location: `config\bingo\presets\`
 {
   "Name": "Overworld - Cursed",
   "Dimension": "minecraft:overworld",
-  "GameMode": "Bingo",
+  "GameMode": "bingo",
   "YSpawnOffset": 50,
   "MaxYLevel": 200,
   "PlayAreaRadius": 1000000,
@@ -1916,7 +1916,7 @@ Location: `config\bingo\presets\`
 {
   "Name": "Nether",
   "Dimension": "minecraft:the_nether",
-  "GameMode": "Bingo",
+  "GameMode": "bingo",
   "YSpawnOffset": 0,
   "MaxYLevel": 110,
   "PlayAreaRadius": 1000000,
