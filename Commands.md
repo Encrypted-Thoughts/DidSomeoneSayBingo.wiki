@@ -230,7 +230,7 @@ Join one of the 8 available teams. Note that you must join using the bingo comma
 
 ***
 
-### `/bingo team set [player] [team]`
+### `/bingo team set [player] [team]` (Op Only)
 
 - player: `player` Specify a player you want to set to be in a team.
 - team: `team` Specify one of the eight available team options: red, orange, yellow, green, pink, purple, cyan, or blue
