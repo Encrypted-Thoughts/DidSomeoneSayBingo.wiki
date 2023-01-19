@@ -1640,5 +1640,628 @@ Location: `config\bingo\itempools\`
 ```
 
 # Game Presets
+Location: `config\bingo\presets\`
+
+### Overworld - Easy
+```json
+{
+  "Name": "Overworld - Easy",
+  "Dimension": "minecraft:overworld",
+  "GameMode": "Bingo",
+  "YSpawnOffset": 50,
+  "MaxYLevel": 200,
+  "PlayAreaRadius": 1000000,
+  "TimeLimit": 20,
+  "TPRandomizationRadius": 2000,
+  "Effects": [
+    {
+      "Type": "minecraft:slow_falling",
+      "Duration": 20,
+      "Amplifier": 6,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:regeneration",
+      "Duration": 20,
+      "Amplifier": 100,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    }
+  ],
+  "StartingGear": [
+    {
+      "Name": "minecraft:stone_pickaxe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:stone_shovel",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:stone_axe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:stone_sword",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:bread",
+      "Amount": 64,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    }
+  ],
+  "ItemPools": [
+    "Overworld - Easy"
+  ]
+}
+```
+
+### Overworld - Normal
+```json
+{
+  "Name": "Overworld - Normal",
+  "Dimension": "minecraft:overworld",
+  "GameMode": "Bingo",
+  "YSpawnOffset": 50,
+  "MaxYLevel": 200,
+  "PlayAreaRadius": 1000000,
+  "TimeLimit": 20,
+  "TPRandomizationRadius": 2000,
+  "Effects": [
+    {
+      "Type": "minecraft:slow_falling",
+      "Duration": 20,
+      "Amplifier": 6,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:regeneration",
+      "Duration": 20,
+      "Amplifier": 100,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    }
+  ],
+  "StartingGear": [
+    {
+      "Name": "minecraft:stone_pickaxe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:stone_shovel",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:stone_axe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:stone_sword",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:bread",
+      "Amount": 64,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    }
+  ],
+  "ItemPools": [
+    "Overworld - Normal"
+  ]
+}
+```
+
+### Overworld - Hard
+```json
+{
+  "Name": "Overworld - Hard",
+  "Dimension": "minecraft:overworld",
+  "GameMode": "Bingo",
+  "YSpawnOffset": 50,
+  "MaxYLevel": 200,
+  "PlayAreaRadius": 1000000,
+  "TimeLimit": 20,
+  "TPRandomizationRadius": 2000,
+  "Effects": [
+    {
+      "Type": "minecraft:slow_falling",
+      "Duration": 20,
+      "Amplifier": 6,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:regeneration",
+      "Duration": 20,
+      "Amplifier": 100,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    }
+  ],
+  "StartingGear": [
+    {
+      "Name": "minecraft:stone_pickaxe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:stone_shovel",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:stone_axe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:stone_sword",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:bread",
+      "Amount": 64,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    }
+  ],
+  "ItemPools": [
+    "Overworld - Hard"
+  ]
+}
+```
+
+### Overworld - Super
+```json
+{
+  "Name": "Overworld - Super",
+  "Dimension": "minecraft:overworld",
+  "GameMode": "Blackout",
+  "YSpawnOffset": 50,
+  "MaxYLevel": 200,
+  "PlayAreaRadius": 1000000,
+  "TimeLimit": 20,
+  "TPRandomizationRadius": 2000,
+  "Effects": [
+    {
+      "Type": "minecraft:slow_falling",
+      "Duration": 20,
+      "Amplifier": 6,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:regeneration",
+      "Duration": 99999,
+      "Amplifier": 100,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": false,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:fire_resistance",
+      "Duration": 99999,
+      "Amplifier": 100,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": false,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:conduit_power",
+      "Duration": 99999,
+      "Amplifier": 20,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": false,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:night_vision",
+      "Duration": 99999,
+      "Amplifier": 100,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": false,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:speed",
+      "Duration": 99999,
+      "Amplifier": 6,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": false,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:jump_boost",
+      "Duration": 99999,
+      "Amplifier": 2,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": false,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:strength",
+      "Duration": 99999,
+      "Amplifier": 3,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": false,
+      "OnRespawn": true
+    }
+  ],
+  "StartingGear": [
+    {
+      "Name": "minecraft:netherite_pickaxe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:netherite_shovel",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:netherite_axe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:netherite_sword",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:golden_carrot",
+      "Amount": 64,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:netherite_helmet",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": true,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:netherite_chestplate",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": true,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:netherite_leggings",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": true,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:netherite_boots",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": true,
+      "Enchantments": [
+        {
+          "Type": "minecraft:depth_strider",
+          "Level": 6
+        }
+      ]
+    }
+  ],
+  "ItemPools": [
+    "Overworld - Normal"
+  ]
+}
+```
+
+### Overworld - Cursed
+```json
+{
+  "Name": "Overworld - Cursed",
+  "Dimension": "minecraft:overworld",
+  "GameMode": "Bingo",
+  "YSpawnOffset": 50,
+  "MaxYLevel": 200,
+  "PlayAreaRadius": 1000000,
+  "TimeLimit": 20,
+  "TPRandomizationRadius": 2000,
+  "Effects": [
+    {
+      "Type": "minecraft:slow_falling",
+      "Duration": 20,
+      "Amplifier": 6,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:regeneration",
+      "Duration": 20,
+      "Amplifier": 100,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:speed",
+      "Duration": 99999,
+      "Amplifier": 255,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": false,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:blindness",
+      "Duration": 99999,
+      "Amplifier": 100,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": false,
+      "OnRespawn": true
+    }
+  ],
+  "StartingGear": [
+    {
+      "Name": "minecraft:iron_pickaxe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:iron_shovel",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:iron_axe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:iron_sword",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:bread",
+      "Amount": 64,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:chainmail_boots",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": true,
+      "Enchantments": [
+        {
+          "Type": "minecraft:depth_strider",
+          "Level": 10
+        },
+        {
+          "Type": "minecraft:unbreaking",
+          "Level": 10
+        },
+        {
+          "Type": "minecraft:binding_curse",
+          "Level": 1
+        },
+        {
+          "Type": "minecraft:vanishing_curse",
+          "Level": 1
+        }
+      ]
+    }
+  ],
+  "ItemPools": [
+    "Overworld - Normal"
+  ]
+}
+```
+
+### Nether
+```json
+{
+  "Name": "Nether",
+  "Dimension": "minecraft:the_nether",
+  "GameMode": "Bingo",
+  "YSpawnOffset": 0,
+  "MaxYLevel": 110,
+  "PlayAreaRadius": 1000000,
+  "TimeLimit": 20,
+  "TPRandomizationRadius": 2000,
+  "Effects": [
+    {
+      "Type": "minecraft:fire_resistance",
+      "Duration": 20,
+      "Amplifier": 100,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:slow_falling",
+      "Duration": 20,
+      "Amplifier": 6,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    },
+    {
+      "Type": "minecraft:regeneration",
+      "Duration": 20,
+      "Amplifier": 100,
+      "Ambient": false,
+      "ShowParticles": false,
+      "ShowIcon": true,
+      "OnRespawn": true
+    }
+  ],
+  "StartingGear": [
+    {
+      "Name": "minecraft:diamond_pickaxe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:diamond_shovel",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:diamond_axe",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:diamond_sword",
+      "Amount": 1,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    },
+    {
+      "Name": "minecraft:bread",
+      "Amount": 64,
+      "OnRespawn": true,
+      "AutoEquip": false,
+      "Enchantments": []
+    }
+  ],
+  "ItemPools": [
+    "Nether"
+  ]
+}
+```
 
 # Replacement Blocks
+Location: `config\bingo\replacement.json`
+
+```json
+{
+  "Blocks": [
+    {
+      "Pos": {
+        "X": -8,
+        "Y": 204,
+        "Z": 18
+      },
+      "DefaultBlock": "black_stained_glass",
+      "RedBlock": "red_stained_glass",
+      "GreenBlock": "lime_stained_glass",
+      "BlueBlock": "blue_stained_glass",
+      "PurpleBlock": "purple_stained_glass",
+      "PinkBlock": "pink_stained_glass",
+      "OrangeBlock": "orange_stained_glass",
+      "YellowBlock": "yellow_stained_glass",
+      "CyanBlock": "cyan_stained_glass"
+    },
+    {
+      "Pos": {
+        "X": -9,
+        "Y": 204,
+        "Z": 19
+      },
+      "DefaultBlock": "black_concrete",
+      "RedBlock": "red_concrete",
+      "GreenBlock": "lime_concrete",
+      "BlueBlock": "blue_concrete",
+      "PurpleBlock": "purple_concrete",
+      "PinkBlock": "pink_concrete",
+      "OrangeBlock": "orange_concrete",
+      "YellowBlock": "yellow_concrete",
+      "CyanBlock": "cyan_concrete"
+    }
+  ]
+}
+```
