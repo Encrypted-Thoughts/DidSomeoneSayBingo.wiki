@@ -2,6 +2,8 @@
 | :---                                                                            |  :---:  | :---         |
 | `/teamtp`                                                                       | no      | Teleport to a random teammate that's more than 50 blocks away |
 | `/clarify <row> <column>`                                                       | no      | Get the name of the item at the specified row and column on the bingo card |
+| `/leave`                                                                        | no      | Leave the game and your current team and be teleported back to the spawn hub |
+| `/playercount`                                                                  | no      | Get the total number of players online |
 | `/bingo`                                                                        | no      | Gets this list of commands and their descriptions |
 | `/bingo generate <start>`                                                       | no      | Generates a new bingo card and optionally starts a game at the same time |
 | `/bingo start`                                                                  | no      | Starts a game of bingo with the current generated card |
