@@ -30,3 +30,14 @@ Game presets are essentially just a way to save game settings so that they can b
 | Overworld - Super | Spawn in the overworld with netherite tools, armor, and helpful status effects and find normal difficulty items. Meant to be a more fast paced game that removes some of the more tedious repetitive things you have to do as part of a normal game. |
 | Overworld - Cursed | Spawn in the overworld with iron tools and not so helpful status effects... Mostly blindness and super speed. See how many items you can get. |
 | Nether | Spawn in the nether with diamond tools and find items currated to be found in the nether. |
+
+### Item Pools
+Item pools are predefined lists of groups of items. A few come by default but like game presets it is possible to [define your own item pools as new config files](https://github.com/Encrypted-Thoughts/DidSomeoneSayBingo/wiki/Configs#item-pools).
+| Item Pool | Description |
+| :--- | :--- |
+| Overworld - Easy | Items currated to be easy to find in the overworld |
+| Overworld - Normal | Items currated to be moderately difficult to find in the overworld |
+| Overworld - Hard | Items currated to be fairly difficult to find in the overworld |
+| Nether | Items currated that can be found in the nether |
+
+For more information about the specific items that can be found in each item pool see the item pool config page linked above.
