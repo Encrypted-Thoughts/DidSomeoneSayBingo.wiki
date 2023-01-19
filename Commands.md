@@ -45,12 +45,6 @@ Starts a game of bingo with the current generated card.
 
 ***
 
-### `/bingo end` (Op Only)
-
-Command to forcefully end the current game of bingo.
-
-***
-
 ### `/bingo preset [preset]`
 
 - preset: `string` Name of a predefined game preset. Corresponds to a config file.
@@ -70,14 +64,6 @@ View current bingo settings.
 - mode: `string` Specify the game mode from one of the three available options: bingo, lockout, blackout
 
 Set the game mode type to play. Bingo: just normal bingo. Lockout: Getting an item locks it out from other teams. Win on bingo or getting the majority of items. Blackout: Get all the items to win.
-
-***
-
-### `/bingo settings dimension [dimension]` (Op Only)
-
-- dimension: `string` Specify the dimension to start the game in. This list corresponds to the BingoDimensions setting in the bingo.json config file.
-
-Set the dimension the game will start in.
 
 ***
 
@@ -108,22 +94,6 @@ Set the size of the area that teams will be spawned in. This won't stop teams fr
 ### `/bingo settings randomize`
 
 Set game settings to a random game preset.
-
-***
-
-### `/bingo settings ySpawnOffset [offset]` (Op Only)
-
-- offset: `integer` Specify the height to offset from the spawn point.
-
-The offset to spawn above the ground. Defaults to 50 for overworld and 0 for nether. So when spawning in the overworld the player would spawn 50 feet in the air above the ground and float down but in the nether players would spawn directly on the ground.
-
-***
-
-### `/bingo settings maxYLevel [y]` (Op Only)
-
-- y: `integer` Specify the highest point a spawn point will be found at.
-
-The max height at which to find a spawn point. Defaults to 200 for overworld and 110 for nether.
 
 ***
 
@@ -230,15 +200,6 @@ Join one of the 8 available teams. Note that you must join using the bingo comma
 
 ***
 
-### `/bingo team set [player] [team]` (Op Only)
-
-- player: `player` Specify a player you want to set to be in a team.
-- team: `team` Specify one of the eight available team options: red, orange, yellow, green, pink, purple, cyan, or blue
-
-Set a player to a team.
-
-***
-
 ### `/bingo team randomize [teams?]`
 
 - teams: `integer` Optional parameter to specify a specific number of teams to randomize players into.
@@ -253,7 +214,48 @@ Start a vote to end the current game.
 
 ***
 
-### `/bingo spawn spawnPoint [coords]` (Op Only)
+# Op Only
+
+### `/bingo end`
+
+Command to forcefully end the current game of bingo.
+
+***
+
+### `/bingo settings dimension [dimension]`
+
+- dimension: `string` Specify the dimension to start the game in. This list corresponds to the BingoDimensions setting in the bingo.json config file.
+
+Set the dimension the game will start in.
+
+***
+
+### `/bingo settings ySpawnOffset [offset]`
+
+- offset: `integer` Specify the height to offset from the spawn point.
+
+The offset to spawn above the ground. Defaults to 50 for overworld and 0 for nether. So when spawning in the overworld the player would spawn 50 feet in the air above the ground and float down but in the nether players would spawn directly on the ground.
+
+***
+
+### `/bingo settings maxYLevel [y]`
+
+- y: `integer` Specify the highest point a spawn point will be found at.
+
+The max height at which to find a spawn point. Defaults to 200 for overworld and 110 for nether.
+
+***
+
+### `/bingo team set [player] [team]`
+
+- player: `player` Specify a player you want to set to be in a team.
+- team: `team` Specify one of the eight available team options: red, orange, yellow, green, pink, purple, cyan, or blue
+
+Set a player to a team.
+
+***
+
+### `/bingo spawn spawnPoint [coords]`
 
 - coords: `coordinates` Set the x y z coordinates where the spawn point in the bingo hub should be.
 
@@ -261,7 +263,7 @@ Set the spawn point for the bingo spawn hub.
 
 ***
 
-### `/bingo spawn displayPoint [coords]` (Op Only)
+### `/bingo spawn displayPoint [coords]`
 
 - coords: `coordinates` Set the x y z coordinates where the bottom left block of the bingo display board should go.
 
@@ -269,7 +271,7 @@ Set the bottom left corner where the bingo board will generate.
 
 ***
 
-### `/bingo spawn concrete [coords]` (Op Only)
+### `/bingo spawn concrete [coords]`
 
 - coords: `coordinates` Specify an x y z coordinate to be changed into corresponding concrete colors for the game victor.
 
@@ -277,7 +279,7 @@ Set coordinates to change into the winning team colors in concrete on game end.
 
 ***
 
-### `/bingo spawn concrete start | end [coords]` (Op Only)
+### `/bingo spawn concrete start | end [coords]`
 
 - coords: `coordinates` Specify an x y z coordinate to be changed into corresponding concrete colors for the game victor.
 
@@ -285,7 +287,7 @@ Set coordinates for an area that should be changed into the winning team colors 
 
 ***
 
-### `/bingo spawn glass [coords]` (Op Only)
+### `/bingo spawn glass [coords]`
 
 - coords: `coordinates` Specify an x y z coordinate to be changed into corresponding glass colors for the game victor.
 
@@ -293,10 +295,8 @@ Set coordinates to change into the winning team colors in glass on game end.
 
 ***
 
-### `/bingo spawn glass start | end [coords]` (Op Only)
+### `/bingo spawn glass start | end [coords]`
 
 - coords: `coordinates` Specify an x y z coordinate to be changed into corresponding glass colors for the game victor.
 
 Set coordinates for an area that should be changed into the winning team colors in glass on game end by setting a start point and then an end point so that the entire cuboid area will be selected.
-
-***
