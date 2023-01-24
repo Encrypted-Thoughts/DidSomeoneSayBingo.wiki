@@ -1334,7 +1334,78 @@ Location: `config\bingo\itempools\`
     {
       "Weight": 1.0,
       "Items": [
-        "minecraft:bone"
+        "minecraft:soul_sand",
+        "minecraft:soul_soil"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:ender_pearl"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:spectral_arrow"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:soul_lantern"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:crimson_roots",
+        "minecraft:warped_roots"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:iron_boots",
+        "minecraft:iron_chestplate",
+        "minecraft:iron_helmet",
+        "minecraft:iron_leggings",
+        "minecraft:iron_ingot",
+        "minecraft:iron_block",
+        "minecraft:iron_nugget",
+        "minecraft:iron_hoe"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:bone",
+        "minecraft:bone_meal",
+        "minecraft:bone_block"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:soul_campfire"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:lava_bucket"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:rotten_flesh"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:nether_sprouts"
       ]
     },
     {
@@ -1346,13 +1417,69 @@ Location: `config\bingo\itempools\`
     {
       "Weight": 1.0,
       "Items": [
+        "minecraft:diamond_boots",
+        "minecraft:diamond_chestplate",
+        "minecraft:diamond_leggings",
+        "minecraft:diamond_helmet"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:crimson_stem",
+        "minecraft:crimson_planks",
+        "minecraft:crimson_door",
+        "minecraft:crimson_sign",
+        "minecraft:crimson_trapdoor",
+        "minecraft:stripped_crimson_stem"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:wither_skeleton_skull"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
         "minecraft:leather"
       ]
     },
     {
       "Weight": 1.0,
       "Items": [
-        "minecraft:diamond"
+        "minecraft:magma_cream"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:porkchop",
+        "minecraft:cooked_porkchop"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:golden_chestplate",
+        "minecraft:golden_helmet",
+        "minecraft:golden_leggings",
+        "minecraft:golden_boots"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:diamond",
+        "minecraft:diamond_block"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:crimson_hanging_sign",
+        "minecraft:warped_hanging_sign"
       ]
     },
     {
@@ -1365,13 +1492,25 @@ Location: `config\bingo\itempools\`
     {
       "Weight": 1.0,
       "Items": [
-        "minecraft:blackstone"
+        "minecraft:fishing_rod",
+        "minecraft:warped_fungus_on_a_stick"
       ]
     },
     {
       "Weight": 1.0,
       "Items": [
-        "minecraft:basalt"
+        "minecraft:blackstone",
+        "minecraft:polished_blackstone",
+        "minecraft:polished_blackstone_bricks",
+        "minecraft:cracked_polished_blackstone_bricks",
+        "minecraft:chiseled_polished_blackstone"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:basalt",
+        "minecraft:polished_basalt"
       ]
     },
     {
@@ -1389,7 +1528,60 @@ Location: `config\bingo\itempools\`
     {
       "Weight": 1.0,
       "Items": [
-        "minecraft:obsidian"
+        "minecraft:ghast_tear"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:quartz",
+        "minecraft:quartz_block",
+        "minecraft:quartz_bricks",
+        "minecraft:quartz_pillar",
+        "minecraft:chiseled_quartz_block"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:warped_stem",
+        "minecraft:warped_planks",
+        "minecraft:warped_door",
+        "minecraft:warped_sign",
+        "minecraft:warped_trapdoor",
+        "minecraft:stripped_warped_stem"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:gold_block",
+        "minecraft:gold_ingot",
+        "minecraft:gold_nugget"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:obsidian",
+        "minecraft:crying_obsidian"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:golden_axe",
+        "minecraft:golden_hoe",
+        "minecraft:golden_pickaxe",
+        "minecraft:golden_shovel",
+        "minecraft:golden_sword"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:warped_fungus",
+        "minecraft:crimson_fungus"
       ]
     },
     {
@@ -1402,7 +1594,68 @@ Location: `config\bingo\itempools\`
       "Weight": 1.0,
       "Items": [
         "minecraft:hopper",
-        "minecraft:chain"
+        "minecraft:iron_door",
+        "minecraft:iron_bars",
+        "minecraft:iron_trapdoor",
+        "minecraft:smithing_table",
+        "minecraft:chain",
+        "minecraft:tripwire_hook"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:soul_torch"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:nether_brick",
+        "minecraft:red_nether_bricks",
+        "minecraft:nether_bricks",
+        "minecraft:chiseled_nether_bricks",
+        "minecraft:cracked_nether_bricks"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:name_tag"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:blaze_rod",
+        "minecraft:blaze_powder"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:diamond_hoe"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:weeping_vines",
+        "minecraft:twisting_vines"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:gilded_blackstone"
+      ]
+    },
+    {
+      "Weight": 1.0,
+      "Items": [
+        "minecraft:nether_wart_block",
+        "minecraft:nether_wart",
+        "minecraft:warped_wart_block"
       ]
     }
   ]
