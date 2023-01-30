@@ -39,5 +39,6 @@ Item pools are predefined lists of groups of items. A few come by default but li
 | Overworld - Normal | Items currated to be moderately difficult to find in the overworld |
 | Overworld - Hard | Items currated to be fairly difficult to find in the overworld |
 | Nether | Items currated that can be found in the nether |
+| All | Just a straight pool of every item in the game, excluding items only obtainable in creative. |
 
 For more information about the specific items that can be found in each item pool see the item pool config page linked above.
