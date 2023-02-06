@@ -18,6 +18,7 @@ Currently there are three different game varieties supported.
 | Bingo | The first team to complete a row, column, or diagonal on the bingo card wins the game. |
 | Lockout | The same as Bingo except with the added twist that only a single team can claim each item and then it locks out so other teams can no longer get it. The game will also complete early if a team obtains a substantial lead in items. |
 | Blackout | The first team to find all items on the bingo card wins the game. |
+| Hidden | The same as Bingo except the diagonal items start out hidden and are revealed every two minutes during the game. |
 
 ### Game Presets
 Game presets are essentially just a way to save game settings so that they can be quickly changed with a single command. There are few presets that are created by default by DSSBingo but more can be [created by adding config files to represent whatever preset you want](https://github.com/Encrypted-Thoughts/DidSomeoneSayBingo/wiki/Configs#game-presets).
