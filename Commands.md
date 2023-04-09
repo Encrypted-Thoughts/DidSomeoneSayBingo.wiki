@@ -156,6 +156,14 @@ Presets to make changing tools and giving bread easier than manually changing th
 
 ***
 
+### `/bingo settings items set [itempool]`
+
+- itempool: `string` Specify an item pool to be added for picking items to go on the bingo card. Corresponds to predefined config files.
+
+Clears the current selected items pools and adds the specified item pool as the only selected item pool.
+
+***
+
 ### `/bingo settings items add [itempool]`
 
 - itempool: `string` Specify an item pool to be added for picking items to go on the bingo card. Corresponds to predefined config files.
