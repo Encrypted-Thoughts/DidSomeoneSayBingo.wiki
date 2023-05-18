@@ -1,4 +1,4 @@
-![bingo banner](https://user-images.githubusercontent.com/50642352/213353537-06016837-9d01-44f5-a09d-b0c83d6781cf.png)
+![bingo banner](https://user-images.githubusercontent.com/50642352/230751754-c05adbe9-179f-453b-95c0-786b60ef2479.png)
 ---
 
 DSSBingo is a fabric version of my interpretation of minecraft bingo intended to be able to run as a server side only mod where vanilla clients can join and play.
